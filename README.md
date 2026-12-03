@@ -18,19 +18,10 @@ Tables are linked with primary and foreign keys, so each fact is stored once.
 ## Files
 
 - `library_db.py` - starter script that creates the tables, inserts sample data and runs example queries. The starter database and example queries were provided to me as a learning base.
-- `my_queries.py` - queries I wrote myself while practicing (see below).
 
-## SQL topics practiced
+## SQL topics in the starter script
 
-The starter script demonstrates joins, subqueries, CTEs, window functions, a view, and an index with a query plan.
-
-## Queries I wrote myself
-
-Add one line here for each query you have written and run yourself. For example:
-
-- Listed all members from a given city using `WHERE`.
-- Listed each book with its author's name using `JOIN`.
-- Found members with more than one loan using `GROUP BY` and `HAVING`.
+Joins, subqueries, CTEs, window functions, a view, and an index with a query plan.
 
 ## How to run
 
